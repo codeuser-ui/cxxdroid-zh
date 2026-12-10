@@ -9,6 +9,12 @@
 给安卓上的 C/C++ IDE **CxxDroid**（`ru.iiec.cxxdroid`）做的简体中文界面补丁版。
 只替换界面文案，不动代码、编译器和原生库。
 
+## 下载
+
+**[Releases → v6.0-zh.1](https://github.com/codeuser-ui/cxxdroid-zh/releases/latest)** · `Cxxdroid-6.0_arm64-zh.apk`（69 MiB，arm64）
+
+装之前先看 [INSTALL.md](INSTALL.md)：**必须先卸载官方版，会丢项目和已装库**。
+
 | 项目 | 值 |
 | --- | --- |
 | 上游版本 | 6.0_arm64（versionCode 1076） |
