@@ -1,0 +1,7 @@
+*.jks
+*.keystore
+base/
+flats/
+*.apk
+*.zip
+cxxdroid-zh.jks
